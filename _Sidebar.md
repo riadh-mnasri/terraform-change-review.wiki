@@ -3,4 +3,6 @@
 - [Reviewing plans](Reviewing-plans)
 - [Claude Code and MCP](Claude-Code-and-MCP)
 - [Coverage and validation](Coverage-and-validation)
+- [Troubleshooting](Troubleshooting)
+- [Community](Community)
 - [Contributing](Contributing)
