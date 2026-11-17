@@ -1,0 +1,6 @@
+- [Home](Home)
+- [Getting started](Getting-started)
+- [Reviewing plans](Reviewing-plans)
+- [Claude Code and MCP](Claude-Code-and-MCP)
+- [Coverage and validation](Coverage-and-validation)
+- [Contributing](Contributing)
